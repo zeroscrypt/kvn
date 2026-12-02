@@ -1705,7 +1705,7 @@ dependencies = [
 
 [[package]]
 name = "kvn-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "percent-encoding",
@@ -1717,7 +1717,7 @@ dependencies = [
 
 [[package]]
 name = "kvn-desktop"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "kvn-core",
  "kvn-engine",
@@ -1732,7 +1732,7 @@ dependencies = [
 
 [[package]]
 name = "kvn-engine"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "kvn-core",
  "libc",
