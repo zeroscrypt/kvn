@@ -27,6 +27,11 @@ git_release_draft = true
 # (avoids tagging arbitrary pushes).
 release_always = false
 
+# Nothing is published, so API-compatibility checks have nothing to protect.
+# They also need GTK/WebKitGTK headers to build the Tauri app on the Linux
+# release-plz runner, which is why they used to fail on every push to main.
+semver_check = false
+
 # Internal plumbing crates: versioned in lockstep with the product, but the
 # tag and the draft release are created only by kvn-desktop. Their changelog
 # entries land in the root CHANGELOG.md through `changelog_include` below.
