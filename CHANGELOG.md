@@ -3,6 +3,12 @@
 Формат по мотивам [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
 версии — [SemVer](https://semver.org/lang/ru/).
 
+## [0.1.1](https://github.com/zeroscrypt/kvn/compare/v0.1.0...v0.1.1) - 2026-12-02
+
+### Other
+
+- update Cargo.lock dependencies
+
 ## [0.1.0] — 2026-10-16
 
 Первая версия: десктопный клиент под macOS (первичная проверка), Linux и
