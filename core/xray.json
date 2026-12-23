@@ -1,36 +1,36 @@
 {
   "repository": "XTLS/Xray-core",
-  "release": "v26.3.27",
+  "release": "v26.12.22",
   "assets": [
     {
       "platform": "macos-arm64",
       "triple": "aarch64-apple-darwin",
       "file": "Xray-macos-arm64-v8a.zip",
-      "sha256": "2e93a67e8aa1936ecefb307e120830fcbd4c643ab9b1c46a2d0838d5f8409eaf"
+      "sha256": "c3557df4142391c5d10e9f05ef35bd7ed5ea0bb6e6d847eeb03ec350db2f130d"
     },
     {
       "platform": "macos-amd64",
       "triple": "x86_64-apple-darwin",
       "file": "Xray-macos-64.zip",
-      "sha256": "f5b0471d3459eff1b82e48af0aeac186abcc3298210070afbbbd8437a4e8b203"
+      "sha256": "feb840618e02b5df981a920f19b00222c5ff939dfde8e56ac2f7b2cf5a91e6da"
     },
     {
       "platform": "linux-amd64",
       "triple": "x86_64-unknown-linux-gnu",
       "file": "Xray-linux-64.zip",
-      "sha256": "23cd9af937744d97776ee35ecad4972cf4b2109d1e0fe6be9930467608f7c8ae"
+      "sha256": "70d9c5eaee8950b117c1a00ee118ae1e65d3bfd4217c7447a4b37b0cb9d7d34e"
     },
     {
       "platform": "linux-arm64",
       "triple": "aarch64-unknown-linux-gnu",
       "file": "Xray-linux-arm64-v8a.zip",
-      "sha256": "4d30283ae614e3057f730f67cd088a42be6fdf91f8639d82cb69e48cde80413c"
+      "sha256": "8285bb6947cd549abdee391ec022860bdf1230a410b4fc57bd2ecbedbe9c4bd6"
     },
     {
       "platform": "windows-amd64",
       "triple": "x86_64-pc-windows-msvc",
       "file": "Xray-windows-64.zip",
-      "sha256": "d004c39288ce9ada487c6f398c7c545f7d749e44bdfdd59dbc9f865afba4e1ad"
+      "sha256": "911102b2e68f91e38c44a54081657c25c586a1f4119a809b68e24c2e382a369d"
     }
   ]
 }
